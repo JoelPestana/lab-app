@@ -2,7 +2,7 @@ import { Suspense } from "react";
 import { headers } from "next/headers";
 import { connection } from "next/server";
 
-const MY_NAME = "Joel Pestana";
+const MY_NAME = "Joel Pestana Cano";
 
 export default function Home() {
   return (
